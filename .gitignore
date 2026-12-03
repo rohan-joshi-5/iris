@@ -1,2 +1,10 @@
-.venv
-yolov8n.pt
+.venv/
+__pycache__/
+datasets/
+runs/
+*.pt
+*.onnx
+*.tflite
+data/
+results/*.png
+.DS_Store

@@ -1,0 +1,6 @@
+module,device,median_ms,p95_ms
+gate,cpu,0.5,0.6
+yolo11n,cpu,33.2,51.3
+midas_small,cpu,55.9,78.7
+yolo11n,cuda,5.0,5.7
+midas_small,cuda,9.9,11.3

@@ -1,0 +1,7 @@
+condition  median_score  flagged%
+clean            1659.8      23
+blur_low          297.6      86
+blur_mid          120.7      98
+blur_high          81.0     100
+dark_mid          240.4      95
+fog_mid            86.5     100

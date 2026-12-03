@@ -1,0 +1,11 @@
+torch
+torchvision
+ultralytics
+opencv-python
+numpy
+scipy
+pandas
+matplotlib
+pyyaml
+timm
+pytest
