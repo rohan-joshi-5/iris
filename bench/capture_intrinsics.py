@@ -10,3 +10,6 @@ while True:
     k = cv2.waitKey(1) & 0xFF
     if k == ord("s"): cv2.imwrite(f"data/intrinsics/{n:02d}.jpg", f); n += 1; print("saved", n, f.shape)
     if k == ord("q"): break
+#in the earlier version such as this 
+#the callibration has to be done on ebvery camera device before hand to work up oii rdown towards the different focal lengths 
+#curvature of different cameras
